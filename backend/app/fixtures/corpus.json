@@ -1,0 +1,55 @@
+{
+  "dataset": "p12-policy-corpus",
+  "version": "1.0.0",
+  "description": "Eight synthetic internal policy notes. No real company or personal data.",
+  "documents": [
+    {
+      "filename": "leave-policy.md",
+      "classification": "internal",
+      "purpose": "Load the annual leave policy for retrieval",
+      "text": "# Annual leave policy\n\nEmployees accrue 1.5 days of annual leave for each full month of service. Leave accrues from the first day of employment.\n\nCarry-over is limited to five days into the next leave year. Unused days above the carry-over limit are forfeited on 31 March. Managers approve leave requests in the HR portal at least five working days ahead."
+    },
+    {
+      "filename": "parental-leave.md",
+      "classification": "internal",
+      "purpose": "Load the parental leave policy for retrieval",
+      "text": "# Parental leave\n\nPrimary caregivers receive 16 weeks of paid parental leave after the birth or adoption of a child. Secondary caregivers receive four weeks of paid leave.\n\nParental leave can start up to four weeks before the expected birth date. It is separate from annual leave and does not reduce the annual leave balance."
+    },
+    {
+      "filename": "remote-work.md",
+      "classification": "internal",
+      "purpose": "Load the remote work policy for retrieval",
+      "text": "# Remote work\n\nEmployees may work remotely up to three days each week with manager approval. Core collaboration days are set by each team and announced in advance.\n\nA one-time home office allowance of 300 dollars covers a desk chair or monitor. Receipts for the allowance are submitted through the expense tool."
+    },
+    {
+      "filename": "expense-policy.md",
+      "classification": "internal",
+      "purpose": "Load the expense reimbursement policy for retrieval",
+      "text": "# Expense reimbursement\n\nAn itemised receipt is required for any expense above 25 dollars. Claims without receipts are reimbursed only when the purchase was approved in advance.\n\nReimbursement is paid within 30 days of approval. Travel claims must cite reference code EXP-4417 on the claim header."
+    },
+    {
+      "filename": "device-standard.md",
+      "classification": "internal",
+      "purpose": "Load the device standard for retrieval",
+      "text": "# Device standard\n\nEach employee is issued one laptop. Laptops are refreshed every 36 months, or earlier when a hardware fault is confirmed by the service desk.\n\nEvery device carries an asset tag. Report a lost device to the service desk within 24 hours so it can be locked remotely."
+    },
+    {
+      "filename": "password-policy.md",
+      "classification": "confidential",
+      "purpose": "Load the password policy for retrieval",
+      "text": "# Password policy\n\nPassphrases must be at least 16 characters long and must not be reused across the last 10 changes. Passwords are not rotated on a schedule; they change only after a suspected compromise.\n\nMulti-factor authentication is required for email, the VPN and all administrative consoles."
+    },
+    {
+      "filename": "travel-policy.md",
+      "classification": "internal",
+      "purpose": "Load the business travel policy for retrieval",
+      "text": "# Business travel\n\nFlights in economy class are booked for journeys under six hours. Journeys of six hours or more may be booked in premium economy with director approval.\n\nHotel rates are capped at 180 dollars per night in most cities. Lodging above the cap needs pre-approval from the budget owner."
+    },
+    {
+      "filename": "security-incident.md",
+      "classification": "internal",
+      "purpose": "Load the security incident reporting procedure for retrieval",
+      "text": "# Security incident reporting\n\nSuspected phishing must be reported within one hour of discovery by forwarding the message to the security mailbox. Do not click links or open attachments in the suspicious message.\n\nThe security team acknowledges every report within one business day and records the outcome in the incident log."
+    }
+  ]
+}

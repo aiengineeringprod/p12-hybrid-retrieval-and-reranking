@@ -1,0 +1,434 @@
+{
+  "dataset": {
+    "corpus": "1.0.0",
+    "queries": "1.0.0",
+    "documents": 8,
+    "queries_count": 12
+  },
+  "environment": {
+    "embedder": "fixture-concept-hash-384",
+    "reranker": "fixture-coverage-v1",
+    "candidate_k": 20,
+    "top_k": 10,
+    "rrf_k": 60
+  },
+  "modes": {
+    "dense_only": {
+      "recall_at_3": 1.0,
+      "mrr_at_10": 0.8333,
+      "by_kind": {
+        "code": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "lexical": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 0.9167
+        },
+        "synonym": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 0.7
+        }
+      },
+      "queries": [
+        {
+          "id": "q01",
+          "kind": "lexical",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q02",
+          "kind": "synonym",
+          "top_filename": "parental-leave.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q03",
+          "kind": "synonym",
+          "top_filename": "parental-leave.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q04",
+          "kind": "lexical",
+          "top_filename": "parental-leave.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q05",
+          "kind": "synonym",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q06",
+          "kind": "lexical",
+          "top_filename": "remote-work.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q07",
+          "kind": "lexical",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q08",
+          "kind": "code",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q09",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q10",
+          "kind": "lexical",
+          "top_filename": "security-incident.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q11",
+          "kind": "lexical",
+          "top_filename": "security-incident.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q12",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        }
+      ]
+    },
+    "sparse_only": {
+      "recall_at_3": 0.9167,
+      "mrr_at_10": 0.8333,
+      "by_kind": {
+        "code": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "lexical": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "synonym": {
+          "recall_at_3": 0.8,
+          "mrr_at_10": 0.6
+        }
+      },
+      "queries": [
+        {
+          "id": "q01",
+          "kind": "lexical",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q02",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q03",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 0,
+          "reciprocal_rank": 0.0
+        },
+        {
+          "id": "q04",
+          "kind": "lexical",
+          "top_filename": "parental-leave.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q05",
+          "kind": "synonym",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q06",
+          "kind": "lexical",
+          "top_filename": "remote-work.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q07",
+          "kind": "lexical",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q08",
+          "kind": "code",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q09",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q10",
+          "kind": "lexical",
+          "top_filename": "password-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q11",
+          "kind": "lexical",
+          "top_filename": "security-incident.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q12",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_3": 0.9167,
+      "mrr_at_10": 0.8542,
+      "by_kind": {
+        "code": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "lexical": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "synonym": {
+          "recall_at_3": 0.8,
+          "mrr_at_10": 0.65
+        }
+      },
+      "queries": [
+        {
+          "id": "q01",
+          "kind": "lexical",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q02",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q03",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 0,
+          "reciprocal_rank": 0.25
+        },
+        {
+          "id": "q04",
+          "kind": "lexical",
+          "top_filename": "parental-leave.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q05",
+          "kind": "synonym",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q06",
+          "kind": "lexical",
+          "top_filename": "remote-work.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q07",
+          "kind": "lexical",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q08",
+          "kind": "code",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q09",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q10",
+          "kind": "lexical",
+          "top_filename": "password-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q11",
+          "kind": "lexical",
+          "top_filename": "security-incident.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q12",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "recall_at_3": 0.9167,
+      "mrr_at_10": 0.8542,
+      "by_kind": {
+        "code": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "lexical": {
+          "recall_at_3": 1.0,
+          "mrr_at_10": 1.0
+        },
+        "synonym": {
+          "recall_at_3": 0.8,
+          "mrr_at_10": 0.65
+        }
+      },
+      "queries": [
+        {
+          "id": "q01",
+          "kind": "lexical",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q02",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q03",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 0,
+          "reciprocal_rank": 0.25
+        },
+        {
+          "id": "q04",
+          "kind": "lexical",
+          "top_filename": "parental-leave.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q05",
+          "kind": "synonym",
+          "top_filename": "leave-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 0.5
+        },
+        {
+          "id": "q06",
+          "kind": "lexical",
+          "top_filename": "remote-work.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q07",
+          "kind": "lexical",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q08",
+          "kind": "code",
+          "top_filename": "expense-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q09",
+          "kind": "synonym",
+          "top_filename": "device-standard.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q10",
+          "kind": "lexical",
+          "top_filename": "password-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q11",
+          "kind": "lexical",
+          "top_filename": "security-incident.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        },
+        {
+          "id": "q12",
+          "kind": "synonym",
+          "top_filename": "travel-policy.md",
+          "hit_at_3": 1,
+          "reciprocal_rank": 1.0
+        }
+      ]
+    }
+  },
+  "limitations": "Fixture embedder and reranker, 8 documents, 12 queries. Small sample: differences of one query are not statistically meaningful."
+}

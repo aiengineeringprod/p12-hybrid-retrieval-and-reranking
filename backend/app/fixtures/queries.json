@@ -1,0 +1,79 @@
+{
+  "dataset": "p12-policy-queries",
+  "version": "1.0.0",
+  "description": "Twelve queries with one expected document each. kind: lexical (shares words), synonym (needs concept mapping), code (exact identifier).",
+  "queries": [
+    {
+      "id": "q01",
+      "kind": "lexical",
+      "query": "How many days of annual leave do employees accrue each month?",
+      "expected": "leave-policy.md"
+    },
+    {
+      "id": "q02",
+      "kind": "synonym",
+      "query": "How much vacation accumulates monthly?",
+      "expected": "leave-policy.md"
+    },
+    {
+      "id": "q03",
+      "kind": "synonym",
+      "query": "What is the cap on PTO that rolls forward?",
+      "expected": "leave-policy.md"
+    },
+    {
+      "id": "q04",
+      "kind": "lexical",
+      "query": "How long is paid parental leave for a primary caregiver?",
+      "expected": "parental-leave.md"
+    },
+    {
+      "id": "q05",
+      "kind": "synonym",
+      "query": "Can I work from home several days a week?",
+      "expected": "remote-work.md"
+    },
+    {
+      "id": "q06",
+      "kind": "lexical",
+      "query": "What is the home office allowance amount?",
+      "expected": "remote-work.md"
+    },
+    {
+      "id": "q07",
+      "kind": "lexical",
+      "query": "Which receipts are needed for an expense above a threshold?",
+      "expected": "expense-policy.md"
+    },
+    {
+      "id": "q08",
+      "kind": "code",
+      "query": "What does reference code EXP-4417 apply to?",
+      "expected": "expense-policy.md"
+    },
+    {
+      "id": "q09",
+      "kind": "synonym",
+      "query": "How often is a new computer issued to staff?",
+      "expected": "device-standard.md"
+    },
+    {
+      "id": "q10",
+      "kind": "lexical",
+      "query": "What is the minimum passphrase length?",
+      "expected": "password-policy.md"
+    },
+    {
+      "id": "q11",
+      "kind": "lexical",
+      "query": "How quickly must suspected phishing be reported?",
+      "expected": "security-incident.md"
+    },
+    {
+      "id": "q12",
+      "kind": "synonym",
+      "query": "What is the nightly lodging cap for business travel?",
+      "expected": "travel-policy.md"
+    }
+  ]
+}
