@@ -8,6 +8,7 @@ import type { LucideIcon } from "lucide-react";
 import Evaluation from "./Evaluation";
 import Knowledge from "./Knowledge";
 import Quiz from "./Quiz";
+import BookLink from "./BookLink";
 import { HitScores, IngestPipeline, RetrievalPipeline } from "./Pipeline";
 import {
   allowedClassifications, describeIngest, describeSearch, validateDocument, validateQuery,
@@ -17,7 +18,7 @@ import type {
   SearchMode, SearchResponse, Session,
 } from "./types";
 
-const KNOWLEDGE_PAGES = ["About this Project", "Code Explained", "Tools & Frameworks", "Term Glossary", "API Explorer"];
+const KNOWLEDGE_PAGES = ["About this Project", "From the Book", "Code Explained", "Tools & Frameworks", "Term Glossary", "API Explorer"];
 const WRITER_ROLES = ["contributor", "steward"];
 const FIXTURE_CORPUS_PURPOSE = "Load the fixture policy corpus for hybrid retrieval";
 
@@ -377,6 +378,7 @@ export default function App() {
         </section>}
 
         {KNOWLEDGE_PAGES.includes(page) && page !== "API Explorer" && <Knowledge page={page} module={module} setModule={setModule} source={source} />}
+        {page === "From the Book" && <BookLink />}
         {page === "Check My Understanding" && <Quiz />}
         <footer><span>P12 / Hybrid Retrieval and Reranking</span><span>Learning project. Fixture models by default. No production certification.</span></footer>
       </main>
