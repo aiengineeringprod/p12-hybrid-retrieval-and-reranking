@@ -1,5 +1,29 @@
 # Verification evidence
 
+## Current isolated fixture Compose release
+
+The 2026-12-06 working-tree campaign passed **137 backend, 15 frontend and 1
+browser test**, with zero skipped tests. Images, readiness, 11-path OpenAPI,
+Swagger and owned-stack cleanup passed. The browser loaded all eight fixture
+documents, checked dense/sparse/fusion/rerank lanes, sparse-only degradation,
+stored evidence, duplicate ingestion, evaluation, learning/API pages, seven-answer
+grading in each of four tracks and phone overflow. Seven current README-linked
+captures are persisted.
+
+The menu/icon crash is fixed with one typed label/icon configuration and a
+component regression test.
+[Final report and redacted sibling logs](../../../quality/ci-checks/p12-browser-release/results.json).
+Source SHA-256: `4afed0bd9d628ff3bc529a43254c680f7b5d0df68ecd97ac190b2a8634625f06`.
+Owned namespace: `ci-p12-5eaaa22d3b47`.
+Repeat using the README's portable Compose CI command. Credentials are temporary
+and example-based; the real `.env` and existing databases/volumes were not changed.
+Live Azure, hosted CI, clean-checkout reproduction, collector query, broader
+model-quality/load evaluation and independent acceptance remain unverified.
+
+## Historical native verification
+
+The remaining sections describe the original native run, not this campaign.
+
 Recorded on 2026-12-03 (macOS, Apple Silicon). **Read "Not verified" first.**
 
 ## What was run

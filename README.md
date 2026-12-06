@@ -7,11 +7,9 @@ candidate pool, and every stage is recorded as evidence. Python 3.11 / FastAPI,
 React 19 / TypeScript, PostgreSQL 16 with pgvector. Fixture models are the default:
 no network, no paid calls.
 
-**Status:** backend tests (137) and frontend tests (14) pass natively, the type
-check and production build pass, and the browser flow passes with seven
-screenshots. **Docker Compose was not run.** The Docker Desktop engine did not
-respond in this session, so the path below is written but unverified here. Live
-Azure was not called. See [verification](docs/verification.md) for exact evidence.
+**Status:** the original build ran natively while Docker was unavailable.
+Current isolated fixture Compose/browser results are recorded in
+[verification](docs/verification.md). Live Azure remains unverified.
 
 ## Run with Docker Compose
 
@@ -183,12 +181,12 @@ The [Compose CI workflow](.github/workflows/compose-ci.yml) runs on pull request
 pushes to `main`/`master`, and manual dispatch. It builds images, executes backend
 and frontend tests, starts a fresh fixture stack, and checks readiness, OpenAPI
 and Swagger through the UI proxy.
-Browser scenarios are not part of this project's baseline CI gate.
+This project also runs Playwright scenarios; install frontend dependencies and Chromium before running locally.
 
 Run the same checks from this project directory:
 
 ```bash
-python3 .github/scripts/compose_ci.py --project-id p12
+python3 .github/scripts/compose_ci.py --project-id p12 --browser
 ```
 
 CI generates temporary credentials from `.env.example`; it does not read or

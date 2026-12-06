@@ -67,7 +67,9 @@ test("loads the corpus, searches both ways, explains the evidence and documents 
   await page.getByLabel("Filename").fill("travel-note.md");
   await page.getByLabel("Document text").fill("Hotel rates are capped at 180 dollars per night for business travel.");
   await page.getByRole("button", { name: "Start ingestion", exact: true }).click();
-  await expect(page.locator(".outcome-line")).toContainText(/Created|Unchanged/, { timeout: 20000 });
+  await expect(page.locator(".outcome-line")).toContainText("Created", { timeout: 20000 });
+  await page.getByRole("button", { name: "Start ingestion", exact: true }).click();
+  await expect(page.locator(".outcome-line")).toContainText("Unchanged", { timeout: 20000 });
 
   await page.getByRole("button", { name: "Evaluation", exact: true }).click();
   await expect(page.locator('tr[data-mode="hybrid"]')).toBeVisible({ timeout: 20000 });
@@ -93,6 +95,13 @@ test("loads the corpus, searches both ways, explains the evidence and documents 
   for (const track of ["About this Project", "Hybrid Retrieval", "Fusion & Reranking", "Degradation & Evidence"]) {
     await page.locator(".tabs").getByRole("button", { name: track, exact: true }).click();
     await expect(page.locator(".question")).toHaveCount(7);
+    const grade = page.getByRole("button", { name: "Check all 7 answers" });
+    await expect(grade).toBeDisabled();
+    for (let index = 0; index < 7; index += 1) {
+      await page.locator("article.question").nth(index).getByRole("button").first().click();
+    }
+    await grade.click();
+    await expect(page.getByRole("status")).toContainText("/ 7 correct");
   }
   await page.locator(".tabs").getByRole("button", { name: "About this Project", exact: true }).click();
   await page.screenshot({ path: join(screenshotDirectory, "understanding.png"), fullPage: true });
